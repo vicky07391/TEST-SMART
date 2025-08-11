@@ -1,0 +1,31 @@
+# Core dependencies
+streamlit>=1.28.0
+langchain>=0.1.0
+langgraph>=0.0.20
+langchain-openai>=0.0.5
+langchain-community>=0.0.10
+
+# News API and web search
+newsapi-python>=0.2.6
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+duckduckgo-search>=4.1.0
+
+# Data processing and utilities
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+
+# UI and visualization
+plotly>=5.17.0
+altair>=5.1.0
+
+# Testing and development
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Additional utilities
+python-dateutil>=2.8.0
+pytz>=2023.3 
